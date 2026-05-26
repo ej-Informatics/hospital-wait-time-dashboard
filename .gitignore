@@ -1,0 +1,11 @@
+# R files
+.Rproj.user
+.Rhistory
+.RData
+
+# Database (optional to exclude)
+# data/*.db
+
+# Windows junk
+Thumbs.db
+.DS_Store
